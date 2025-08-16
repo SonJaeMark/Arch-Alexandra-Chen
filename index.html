@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexandra Chen - Architect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Alexandra Chen</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">☰</button>
+            <div class="mobile-menu" id="mobileMenu">
+                <ul>
+                    <li><a href="#home" onclick="closeMobileMenu()">Home</a></li>
+                    <li><a href="#about" onclick="closeMobileMenu()">About</a></li>
+                    <li><a href="#projects" onclick="closeMobileMenu()">Projects</a></li>
+                    <li><a href="#services" onclick="closeMobileMenu()">Services</a></li>
+                    <li><a href="#contact" onclick="closeMobileMenu()">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Architectural Excellence</h1>
+            <p>Creating spaces that inspire, function beautifully, and stand the test of time through innovative design and sustainable practices.</p>
+            <a href="#projects" class="glass-button accent">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About</h2>
+            <div class="about-content">
+                <div class="glass-card">
+                    <div class="about-text">
+                        <p>With over 12 years of experience in architectural design, I specialize in creating sustainable, innovative spaces that seamlessly blend form and function. My approach combines contemporary aesthetics with environmental consciousness.</p>
+                        
+                        <p>I hold a Master's degree in Architecture from MIT and am a licensed architect in California and New York. My work has been featured in Architectural Digest and received multiple AIA awards.</p>
+                        
+                        <p>Every project is an opportunity to create something extraordinary that enhances the lives of those who inhabit the space.</p>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://uploads.onecompiler.io/43s6xt6ew/43tezgf3h/Alexandra%20Chen.jpg" alt="Alexandra Chen - Architect">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="glass-card project-card">
+                    <div class="project-image">
+                        <img src="https://uploads.onecompiler.io/43s6xt6ew/43tezgf3h/Hillside%20Modern%20Residence.jpg" alt="Hillside Modern Residence">
+                    </div>
+                    <h3 class="project-title">Hillside Modern Residence</h3>
+                    <p class="project-description">A 4,500 sq ft contemporary home featuring floor-to-ceiling windows and sustainable materials, perfectly integrated with the natural landscape.</p>
+                    <a href="#" class="glass-button accent" onclick="openProjectModal('hillside')">View Details</a>
+                </div>
+                
+                <div class="glass-card project-card">
+                    <div class="project-image">
+                        <img src="https://uploads.onecompiler.io/43s6xt6ew/43tezgf3h/Tech%20Campus%20Headquarters.jpg" alt="Tech Campus Headquarters">
+                    </div>
+                    <h3 class="project-title">Tech Campus Headquarters</h3>
+                    <p class="project-description">A 50,000 sq ft office complex designed for collaboration and innovation, featuring biophilic design elements and LEED Platinum certification.</p>
+                    <a href="#" class="glass-button accent" onclick="openProjectModal('tech')">View Details</a>
+                </div>
+                
+                <div class="glass-card project-card">
+                    <div class="project-image">
+                        <img src="https://uploads.onecompiler.io/43s6xt6ew/43tezgf3h/Community%20Arts%20Center.jpg" alt="Community Arts Center">
+                    </div>
+                    <h3 class="project-title">Community Arts Center</h3>
+                    <p class="project-description">A 15,000 sq ft cultural hub that serves as a beacon for the arts community, featuring flexible performance spaces and gallery areas.</p>
+                    <a href="#" class="glass-button accent" onclick="openProjectModal('arts')">View Details</a>
+                </div>
+                
+                <div class="glass-card project-card">
+                    <div class="project-image">
+                        <img src="https://uploads.onecompiler.io/43s6xt6ew/43tezgf3h/Nature%20Hut.jpg" alt="Nature Retreat Cabin">
+                    </div>
+                    <h3 class="project-title">Nature Retreat Cabin</h3>
+                    <p class="project-description">A 1,200 sq ft eco-friendly cabin designed for complete harmony with nature, featuring sustainable materials and off-grid capabilities.</p>
+                    <a href="#" class="glass-button accent" onclick="openProjectModal('nature')">View Details</a>
+                </div>
+            </div>
+            <div class="projects-view-all">
+                <a href="#" class="glass-button accent" onclick="showAllProjects()">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">Services</h2>
+            <div class="services-grid">
+                <div class="glass-card">
+                    <div class="service-icon">🏗️</div>
+                    <h3 class="service-title">Architectural Design</h3>
+                    <p>Complete architectural services from concept to construction, specializing in residential and commercial projects.</p>
+                </div>
+                
+                <div class="glass-card">
+                    <div class="service-icon">🌱</div>
+                    <h3 class="service-title">Sustainable Design</h3>
+                    <p>Environmentally conscious design solutions that reduce environmental impact while maximizing efficiency.</p>
+                </div>
+                
+                <div class="glass-card">
+                    <div class="service-icon">📐</div>
+                    <h3 class="service-title">Interior Planning</h3>
+                    <p>Comprehensive interior design services that create cohesive, functional, and beautiful living and working spaces.</p>
+                </div>
+                
+                <div class="glass-card">
+                    <div class="service-icon">🏛️</div>
+                    <h3 class="service-title">Historic Renovation</h3>
+                    <p>Specialized expertise in preserving and modernizing historic structures while maintaining their architectural integrity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="glass-card">
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <p><strong>Email:</strong> hello@alexandrachen.com</p>
+                        <p><strong>Phone:</strong> (555) 123-4567</p>
+                        <p><strong>Address:</strong> 123 Design Street, San Francisco, CA 94102</p>
+
+                        <h3 class="office-hours" >Office Hours</h3>
+                        <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                        <p>Saturday: 10:00 AM - 4:00 PM</p>
+                        <p>Sunday: By appointment only</p>
+                    </div>
+                </div>
+                
+                <div class="glass-card">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="project">Project Type</label>
+                            <input type="text" id="project" name="project" placeholder="e.g., Residential, Commercial, Renovation">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="glass-button accent">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProjectModal()">&times;</button>
+            <img id="modalImage" class="modal-image" src="" alt="">
+            <h2 id="modalTitle" class="modal-title"></h2>
+            <div class="modal-details">
+                <div class="modal-info">
+                    <h4>Project Details</h4>
+                    <p id="modalSize"></p>
+                    <p id="modalYear"></p>
+                    <p id="modalLocation"></p>
+                    <p id="modalClient"></p>
+                </div>
+                <div class="modal-info">
+                    <h4>Key Features</h4>
+                    <ul id="modalFeatures" class="modal-features"></ul>
+                </div>
+            </div>
+            <div id="modalDescription" class="modal-description"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Architectural Design</a></li>
+                        <li><a href="#services">Sustainable Design</a></li>
+                        <li><a href="#services">Interior Planning</a></li>
+                        <li><a href="#services">Historic Renovation</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>123 Design Street<br>San Francisco, CA 94102</p>
+                    <p>Phone: (555) 123-4567<br>Email: hello@alexandrachen.com</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Me</h4>
+                    <p>Stay connected for the latest projects and design insights.</p>
+                    <div class="social-links">
+                        <a href="#" title="LinkedIn">💼</a>
+                        <a href="#" title="Instagram">📷</a>
+                        <a href="#" title="Twitter">🐦</a>
+                        <a href="#" title="Behance">🎨</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Alexandra Chen Architecture. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    </body>
+</html>
